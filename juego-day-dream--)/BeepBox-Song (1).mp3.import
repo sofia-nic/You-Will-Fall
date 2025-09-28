@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://cgj4i1v6ff63g"
+path="res://.godot/imported/BeepBox-Song (1).mp3-8512701a5b64d283d852f68c059f8359.mp3str"
+
+[deps]
+
+source_file="res://BeepBox-Song (1).mp3"
+dest_files=["res://.godot/imported/BeepBox-Song (1).mp3-8512701a5b64d283d852f68c059f8359.mp3str"]
+
+[params]
+
+loop=true
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4
